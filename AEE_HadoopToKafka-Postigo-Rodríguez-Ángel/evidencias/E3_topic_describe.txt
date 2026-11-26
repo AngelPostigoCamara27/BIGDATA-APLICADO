@@ -1,0 +1,106 @@
+PS C:\Users\EXPERTO\Desktop\IA\BIGDATA-APLICADO\AEE_HadoopToKafka-Postigo-Rodríguez-Ángel> python consumidor.py                                                                                                                    
+Consumidor arrancado y escuchando el topic 'telemetria-frio'...
+Mirando alertas de temperatura > -18.0°C 
+
+RECIBIDO | Camión: CAMION-01 | Temp: -21.91°C | Partición: 2 | Offset: 0
+RECIBIDO | Camión: CAMION-02 | Temp: -16.71°C | Partición: 2 | Offset: 1
+ El CAMION-02supera el límite: -16.71°C
+RECIBIDO | Camión: CAMION-03 | Temp: -18.75°C | Partición: 2 | Offset: 2
+RECIBIDO | Camión: CAMION-01 | Temp: -21.47°C | Partición: 2 | Offset: 3
+RECIBIDO | Camión: CAMION-03 | Temp: -15.15°C | Partición: 2 | Offset: 4
+ El CAMION-03supera el límite: -15.15°C
+RECIBIDO | Camión: CAMION-02 | Temp: -16.65°C | Partición: 2 | Offset: 5
+ El CAMION-02supera el límite: -16.65°C
+RECIBIDO | Camión: CAMION-01 | Temp: -17.05°C | Partición: 2 | Offset: 6
+ El CAMION-01supera el límite: -17.05°C
+RECIBIDO | Camión: CAMION-01 | Temp: -21.84°C | Partición: 2 | Offset: 7
+RECIBIDO | Camión: CAMION-01 | Temp: -17.77°C | Partición: 2 | Offset: 8
+ El CAMION-01supera el límite: -17.77°C
+RECIBIDO | Camión: CAMION-01 | Temp: -15.92°C | Partición: 2 | Offset: 9
+ El CAMION-01supera el límite: -15.92°C
+RECIBIDO | Camión: CAMION-01 | Temp: -21.47°C | Partición: 2 | Offset: 10
+RECIBIDO | Camión: CAMION-01 | Temp: -16.65°C | Partición: 2 | Offset: 11
+ El CAMION-01supera el límite: -16.65°C
+RECIBIDO | Camión: CAMION-01 | Temp: -20.6°C | Partición: 2 | Offset: 12
+RECIBIDO | Camión: CAMION-03 | Temp: -18.09°C | Partición: 2 | Offset: 13
+RECIBIDO | Camión: CAMION-02 | Temp: -16.34°C | Partición: 2 | Offset: 14
+ El CAMION-02supera el límite: -16.34°C
+RECIBIDO | Camión: CAMION-02 | Temp: -19.98°C | Partición: 2 | Offset: 15
+RECIBIDO | Camión: CAMION-02 | Temp: -17.98°C | Partición: 2 | Offset: 16
+ El CAMION-02supera el límite: -17.98°C
+RECIBIDO | Camión: CAMION-03 | Temp: -16.35°C | Partición: 2 | Offset: 17
+ El CAMION-03supera el límite: -16.35°C
+RECIBIDO | Camión: CAMION-01 | Temp: -22.0°C | Partición: 2 | Offset: 18
+RECIBIDO | Camión: CAMION-03 | Temp: -15.67°C | Partición: 2 | Offset: 19
+ El CAMION-03supera el límite: -15.67°C
+RECIBIDO | Camión: CAMION-02 | Temp: -16.61°C | Partición: 2 | Offset: 20
+ El CAMION-02supera el límite: -16.61°C
+RECIBIDO | Camión: CAMION-03 | Temp: -16.53°C | Partición: 2 | Offset: 21
+ El CAMION-03supera el límite: -16.53°C
+RECIBIDO | Camión: CAMION-03 | Temp: -17.99°C | Partición: 2 | Offset: 22
+ El CAMION-03supera el límite: -17.99°C
+RECIBIDO | Camión: CAMION-01 | Temp: -18.59°C | Partición: 2 | Offset: 23
+RECIBIDO | Camión: CAMION-03 | Temp: -16.04°C | Partición: 2 | Offset: 24
+ El CAMION-03supera el límite: -16.04°C
+RECIBIDO | Camión: CAMION-02 | Temp: -15.9°C | Partición: 2 | Offset: 25
+ El CAMION-02supera el límite: -15.9°C
+RECIBIDO | Camión: CAMION-02 | Temp: -16.14°C | Partición: 2 | Offset: 26
+ El CAMION-02supera el límite: -16.14°C
+RECIBIDO | Camión: CAMION-01 | Temp: -21.74°C | Partición: 2 | Offset: 27
+RECIBIDO | Camión: CAMION-01 | Temp: -20.06°C | Partición: 2 | Offset: 28
+RECIBIDO | Camión: CAMION-02 | Temp: -16.55°C | Partición: 2 | Offset: 29
+ El CAMION-02supera el límite: -16.55°C
+RECIBIDO | Camión: CAMION-02 | Temp: -19.49°C | Partición: 2 | Offset: 30
+RECIBIDO | Camión: CAMION-03 | Temp: -21.1°C | Partición: 2 | Offset: 31
+RECIBIDO | Camión: CAMION-02 | Temp: -19.21°C | Partición: 2 | Offset: 32
+RECIBIDO | Camión: CAMION-02 | Temp: -15.8°C | Partición: 2 | Offset: 33
+ El CAMION-02supera el límite: -15.8°C
+RECIBIDO | Camión: CAMION-03 | Temp: -21.13°C | Partición: 2 | Offset: 34
+RECIBIDO | Camión: CAMION-03 | Temp: -20.87°C | Partición: 2 | Offset: 35
+RECIBIDO | Camión: CAMION-03 | Temp: -15.2°C | Partición: 2 | Offset: 36
+ El CAMION-03supera el límite: -15.2°C
+RECIBIDO | Camión: CAMION-02 | Temp: -19.18°C | Partición: 2 | Offset: 37
+RECIBIDO | Camión: CAMION-01 | Temp: -16.98°C | Partición: 2 | Offset: 38
+ El CAMION-01supera el límite: -16.98°C
+RECIBIDO | Camión: CAMION-01 | Temp: -19.51°C | Partición: 2 | Offset: 39
+RECIBIDO | Camión: CAMION-03 | Temp: -16.62°C | Partición: 2 | Offset: 40
+ El CAMION-03supera el límite: -16.62°C
+RECIBIDO | Camión: CAMION-03 | Temp: -20.24°C | Partición: 2 | Offset: 41
+RECIBIDO | Camión: CAMION-03 | Temp: -19.42°C | Partición: 2 | Offset: 42
+RECIBIDO | Camión: CAMION-03 | Temp: -17.9°C | Partición: 2 | Offset: 43
+ El CAMION-03supera el límite: -17.9°C
+RECIBIDO | Camión: CAMION-03 | Temp: -21.29°C | Partición: 2 | Offset: 44
+RECIBIDO | Camión: CAMION-01 | Temp: -19.62°C | Partición: 2 | Offset: 45
+RECIBIDO | Camión: CAMION-03 | Temp: -21.48°C | Partición: 2 | Offset: 46
+RECIBIDO | Camión: CAMION-01 | Temp: -19.11°C | Partición: 2 | Offset: 47
+RECIBIDO | Camión: CAMION-02 | Temp: -21.51°C | Partición: 2 | Offset: 48
+RECIBIDO | Camión: CAMION-02 | Temp: -17.57°C | Partición: 2 | Offset: 49
+ El CAMION-02supera el límite: -17.57°C
+RECIBIDO | Camión: CAMION-02 | Temp: -18.31°C | Partición: 2 | Offset: 50
+RECIBIDO | Camión: CAMION-02 | Temp: -19.26°C | Partición: 2 | Offset: 51
+RECIBIDO | Camión: CAMION-01 | Temp: -20.28°C | Partición: 2 | Offset: 52
+RECIBIDO | Camión: CAMION-03 | Temp: -16.66°C | Partición: 2 | Offset: 53
+ El CAMION-03supera el límite: -16.66°C
+RECIBIDO | Camión: CAMION-03 | Temp: -21.24°C | Partición: 2 | Offset: 54
+RECIBIDO | Camión: CAMION-03 | Temp: -19.17°C | Partición: 2 | Offset: 55
+RECIBIDO | Camión: CAMION-01 | Temp: -17.13°C | Partición: 2 | Offset: 56
+ El CAMION-01supera el límite: -17.13°C
+RECIBIDO | Camión: CAMION-01 | Temp: -16.55°C | Partición: 2 | Offset: 57
+ El CAMION-01supera el límite: -16.55°C
+RECIBIDO | Camión: CAMION-02 | Temp: -15.17°C | Partición: 2 | Offset: 58
+ El CAMION-02supera el límite: -15.17°C
+RECIBIDO | Camión: CAMION-02 | Temp: -16.33°C | Partición: 2 | Offset: 59
+ El CAMION-02supera el límite: -16.33°C
+RECIBIDO | Camión: CAMION-03 | Temp: -18.01°C | Partición: 2 | Offset: 60
+RECIBIDO | Camión: CAMION-02 | Temp: -21.11°C | Partición: 2 | Offset: 61
+RECIBIDO | Camión: CAMION-03 | Temp: -20.26°C | Partición: 2 | Offset: 62
+RECIBIDO | Camión: CAMION-03 | Temp: -16.06°C | Partición: 2 | Offset: 63
+ El CAMION-03supera el límite: -16.06°C
+RECIBIDO | Camión: CAMION-03 | Temp: -21.58°C | Partición: 2 | Offset: 64
+RECIBIDO | Camión: CAMION-03 | Temp: -21.24°C | Partición: 2 | Offset: 65
+RECIBIDO | Camión: CAMION-02 | Temp: -18.12°C | Partición: 2 | Offset: 66
+RECIBIDO | Camión: CAMION-03 | Temp: -19.09°C | Partición: 2 | Offset: 67
+RECIBIDO | Camión: CAMION-02 | Temp: -17.45°C | Partición: 2 | Offset: 68
+ El CAMION-02supera el límite: -17.45°C
+RECIBIDO | Camión: CAMION-02 | Temp: -19.25°C | Partición: 2 | Offset: 69
+RECIBIDO | Camión: CAMION-02 | Temp: -18.03°C | Partición: 2 | Offset: 70
