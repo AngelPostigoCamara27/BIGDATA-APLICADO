@@ -1,9 +1,3 @@
-# ==============================================================================
-# Módulo 5075 - Big Data Aplicado (IABD - RD 279/2021)
-# Ecosistema Big Data en Docker: Hadoop (HDFS) + Kafka latest (KRaft) + Spark + DWH
-# Optimizado para entorno de aula (Docker Desktop: 4 CPU / 8 GB RAM)
-# ==============================================================================
-
 services:
   # ----------------------------------------------------------------------------
   # 1. HADOOP HDFS (Almacenamiento distribuido)
@@ -14,7 +8,7 @@ services:
     hostname: namenode
     restart: unless-stopped
     ports:
-      - "50070:9870"   # Interfaz web NameNode (mapeada a 50070 para el lab)
+      - "15070:9870"   # Cambiado de 50070 a 15070 por bloqueo de Windows
       - "9000:9000"    # Puerto RPC HDFS
     volumes:
       - hadoop_namenode:/hadoop/dfs/name
@@ -50,6 +44,7 @@ services:
     image: apache/kafka:latest
     container_name: kafka
     hostname: kafka
+    user: "0:0"        # Evita AccessDeniedException en /tmp/kraft-combined-logs
     restart: unless-stopped
     ports:
       - "9092:9092"    # Acceso desde Windows / host local
@@ -85,7 +80,8 @@ services:
     restart: unless-stopped
     command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
     ports:
-      - "8080:8080"    # Interfaz web Spark Master
+      - "8080:8080"
+      - "4040:4040"    # Interfaz web Spark UI
       - "7077:7077"    # Puerto de envío de trabajos (spark-submit)
     volumes:
       - ./lab-data:/lab-data
@@ -149,9 +145,6 @@ services:
     networks:
       - bigdata-net
 
-# ------------------------------------------------------------------------------
-# VOLÚMENES PERSISTENTES Y RED INTERNA
-# ------------------------------------------------------------------------------
 volumes:
   hadoop_namenode:
   hadoop_datanode:
