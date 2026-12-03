@@ -50,6 +50,7 @@ services:
     image: apache/kafka:latest
     container_name: kafka
     hostname: kafka
+    user: "0:0"        # Evita AccessDeniedException de appuser sobre el volumen en Docker Desktop
     restart: unless-stopped
     ports:
       - "9092:9092"    # Acceso desde Windows / host local
